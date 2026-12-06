@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Synergy 2K25 | National Conference on Digital Economy &amp; Changing Business Paradigms</title>
+<meta name="description" content="Synergy 2K25, 4th National Conference by the Department of Commerce, Christ College of Science &amp; Management, Malur. 14 November 2025, hybrid mode.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b2a5b;--blue:#1565c0;--sky:#e8f1fb;--mist:#f5f9fe;--ink:#14233c;--muted:#53627a;--line:#d5e2f3;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:'Public Sans',system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;color:var(--navy);line-height:1.2}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+section{padding:72px 0}
+section.alt{background:var(--mist)}
+h2{font-size:clamp(1.7rem,3.4vw,2.3rem);margin-bottom:10px}
+.lead{color:var(--muted);max-width:62ch;margin-bottom:34px}
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+nav{display:flex;align-items:center;gap:20px;height:64px}
+nav img{height:34px;width:auto}
+.brand{font-family:'Fraunces',serif;font-weight:700;color:var(--navy);text-decoration:none;font-size:1.15rem;margin-right:auto}
+nav ul{display:flex;gap:18px;list-style:none}
+nav ul a{text-decoration:none;color:var(--ink);font-size:.93rem;font-weight:500}
+nav ul a:hover{color:var(--blue)}
+.menu{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:6px 12px;font:inherit;color:var(--navy)}
+/* hero */
+.hero{background:linear-gradient(160deg,var(--white) 0%,var(--sky) 100%);padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,5.4vw,3.8rem);margin-bottom:6px}
+.hero h1 span{display:block;font-size:.42em;font-weight:600;color:var(--blue);margin-bottom:10px}
+.hero p.sub{font-size:1.15rem;color:var(--muted);margin:14px 0 22px;max-width:50ch}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.facts li{list-style:none;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-weight:500;font-size:.95rem;color:var(--navy)}
+.btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:600;text-decoration:none;margin:0 10px 10px 0;border:2px solid var(--blue)}
+.btn.primary{background:var(--blue);color:#fff}
+.btn.primary:hover{background:var(--navy);border-color:var(--navy)}
+.btn.ghost{color:var(--blue);background:#fff}
+.btn.ghost:hover{background:var(--sky)}
+.hero img.tree{width:100%;max-width:380px;justify-self:center;max-height:520px;object-fit:contain}
+/* about */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.cols p+p{margin-top:14px}
+.audience{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.audience span{background:var(--sky);color:var(--navy);padding:6px 14px;border-radius:8px;font-weight:500;font-size:.95rem}
+/* tracks */
+.tracks{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.track{background:#fff;border:1px solid var(--line);border-top:5px solid var(--blue);border-radius:6px;padding:24px}
+.track h3{font-size:1.2rem;margin-bottom:6px}
+.track p{color:var(--muted);font-style:italic;font-size:.95rem;margin-bottom:12px}
+.track ul{padding-left:20px}
+.track li{margin:3px 0}
+/* guidelines */
+.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.step{border-left:4px solid var(--blue);padding:4px 0 4px 20px}
+.step h3{font-size:1.15rem;margin-bottom:8px}
+.step ul{padding-left:18px;color:var(--ink)}
+.step li{margin:4px 0;font-size:.97rem}
+.format{margin-top:30px;background:var(--navy);color:#fff;border-radius:10px;padding:22px 26px}
+.format h3{color:#fff;font-size:1.1rem;margin-bottom:6px}
+/* dates */
+.timeline{list-style:none;border-left:3px solid var(--line);margin-left:8px}
+.timeline li{position:relative;padding:0 0 22px 28px;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline}
+.timeline li::before{content:"";position:absolute;left:-10px;top:8px;width:17px;height:17px;border-radius:50%;background:#fff;border:4px solid var(--blue)}
+.timeline li.big::before{background:var(--blue)}
+.timeline b{min-width:240px;color:var(--navy)}
+.award{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.prizes{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.prize{background:var(--navy);color:#fff;border-radius:10px;padding:20px;text-align:center}
+.prize strong{display:block;font-family:'Fraunces',serif;font-size:2rem}
+/* fees */
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+th,td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--navy);color:#fff;font-weight:600}
+td:not(:first-child),th:not(:first-child){text-align:right}
+tr:last-child td{border-bottom:0}
+.note{color:var(--muted);font-size:.93rem;margin-top:12px}
+.tablewrap{overflow-x:auto}
+/* poster + committee */
+.poster{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center}
+.poster img{width:100%;border-radius:8px;border:1px solid var(--line);box-shadow:0 10px 30px rgba(11,42,91,.15)}
+.rank{margin-bottom:34px}
+.rank h3{font-size:1.05rem;color:var(--blue);margin-bottom:12px}
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.person{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.person b{display:block;color:var(--navy)}
+.person small{color:var(--muted);display:block}
+.person a{font-size:.93rem;text-decoration:none;font-weight:500}
+/* contact + footer */
+.contact{background:var(--navy);color:#fff}
+.contact h2{color:#fff}
+.contact p{color:#cfe0f7}
+.contact a{color:#fff;font-weight:600}
+.contact .btn.primary{background:#fff;color:var(--navy);border-color:#fff}
+footer{background:#071c40;color:#b8cbe8;padding:30px 0;font-size:.92rem;text-align:center}
+footer img{height:44px;background:#fff;border-radius:6px;padding:4px 10px;margin-bottom:10px}
+@media(max-width:860px){
+ .hero .wrap,.cols,.tracks,.steps,.award,.poster{grid-template-columns:1fr}
+ .hero img.tree{max-width:240px;order:-1}
+ .menu{display:block}
+ nav ul{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;padding:14px 22px;border-bottom:1px solid var(--line);gap:12px}
+ nav ul.open{display:flex}
+ section{padding:52px 0}
+ .timeline b{min-width:0;width:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+ <nav class="wrap" aria-label="Main">
+  <img src="assets/doc-logo.png" alt="Department of Commerce logo">
+  <a class="brand" href="#top">Synergy 2K25</a>
+  <button class="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <ul id="links">
+   <li><a href="#about">About</a></li>
+   <li><a href="#tracks">Tracks</a></li>
+   <li><a href="#submit">Submit a paper</a></li>
+   <li><a href="#dates">Dates</a></li>
+   <li><a href="#register">Register</a></li>
+   <li><a href="#committee">Committee</a></li>
+   <li><a href="#contact">Contact</a></li>
+  </ul>
+ </nav>
+</header>
+
+<main id="top">
+<div class="hero">
+ <div class="wrap">
+  <div>
+   <h1><span>National Conference on</span>Digital Economy &amp; Changing Business Paradigms</h1>
+   <p class="sub">Explore the scope of the digital economy in the era of artificial intelligence. Transforming the future of business in the digital economy.</p>
+   <ul class="facts">
+    <li>14 November 2025</li>
+    <li>Hybrid mode</li>
+    <li>Christ College of Science &amp; Management, Malur</li>
+   </ul>
+   <a class="btn primary" href="#register">Register</a>
+   <a class="btn ghost" href="assets/Synergy_2K25_Brochure.pdf" download>Download brochure</a>
+  </div>
+  <img class="tree" src="assets/tree.png" alt="A tree whose branches carry technology icons: cloud, Wi-Fi, charts and devices">
+ </div>
+</div>
+
+<section id="about">
+ <div class="wrap">
+  <h2>About the conference</h2>
+  <p class="lead">The 4th National Conference organised by the Department of Commerce, in association with IQAC and IIC.</p>
+  <div class="cols">
+   <div>
+    <p>Synergy 2K25 explores how digital technologies are redefining commerce and management in a borderless, innovation-driven world. The digital economy spans e-commerce, fintech, artificial intelligence, blockchain and cloud computing, and it is reshaping how value is created and how stakeholders engage.</p>
+    <p>The conference is a platform for scholars, researchers, industry leaders and policymakers to examine disruption, sustainability and strategic transformation, with critical dialogue and original research.</p>
+    <div class="audience" aria-label="Who can attend">
+     <span>Faculty members</span><span>Research scholars</span><span>Students</span><span>Industry professionals &amp; practitioners</span>
+    </div>
+   </div>
+   <div>
+    <h3>Department of Commerce</h3>
+    <p style="margin-top:8px">Established in 2015 as the pioneering wing of Christ College of Science &amp; Management, Malur, the department offers undergraduate and postgraduate programmes, including the M.Com launched in 2018, and has a dedicated Research Centre. Its flagship national conference, Synergy, is complemented by workshops and seminars, and professional foundation courses such as CA, CMA and CS.</p>
+    <h3 style="margin-top:22px">Christ College of Science &amp; Management</h3>
+    <p style="margin-top:8px">Founded in 2015 under the Carmelites of Mary Immaculate (CMI), guided by the vision of "Excellence and Service". AICTE approved since 2024, with undergraduate, postgraduate, MBA and MSW programmes on its Malur campus.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="tracks" class="alt">
+ <div class="wrap">
+  <h2>Tracks and sub-themes</h2>
+  <p class="lead">Papers are invited under four tracks.</p>
+  <div class="tracks">
+   <article class="track"><h3>Track 1: Digital Disruption &amp; AI Futures</h3><p>How AI, automation and digital transformation are reinventing businesses.</p><ul><li>AI-driven business models</li><li>Robotics and automation in commerce</li><li>Big data &amp; predictive analytics</li><li>Emerging digital platforms</li></ul></article>
+   <article class="track"><h3>Track 2: FinTech, Blockchain &amp; Cybersecurity</h3><p>Shaping the next era of money, trust and digital transactions.</p><ul><li>FinTech innovations &amp; digital banking</li><li>Cryptocurrencies &amp; blockchain ecosystems</li><li>Mobile wallets &amp; digital payments</li><li>Cybersecurity &amp; data ethics</li></ul></article>
+   <article class="track"><h3>Track 3: Smart Supply Chains &amp; Consumer Shifts</h3><p>Agile systems and evolving consumer behaviour in the digital marketplace.</p><ul><li>AI in logistics &amp; retail innovation</li><li>Digitalised supply chains &amp; e-commerce</li><li>Last-mile delivery solutions</li><li>Consumer behaviour in the Gen Z economy</li></ul></article>
+   <article class="track"><h3>Track 4: Sustainability, Innovation &amp; Society</h3><p>Building green, inclusive and interdisciplinary futures for a connected world.</p><ul><li>Sustainable digital enterprises</li><li>AI for climate &amp; green tech</li><li>Circular economy &amp; social impact</li><li>Interdisciplinary innovations linking science, tech and society</li></ul></article>
+  </div>
+ </div>
+</section>
+
+<section id="submit">
+ <div class="wrap">
+  <h2>Guidelines for paper submission</h2>
+  <p class="lead">Send abstracts and full papers to <a href="mailto:synergy@christcollegemalur.com">synergy@christcollegemalur.com</a>.</p>
+  <div class="steps">
+   <div class="step"><h3>1. Abstract submission</h3><ul><li>Abstracts are double-blind peer-reviewed by a panel of experts.</li><li>150–200 words with 6 to 8 keywords.</li><li>Include author name, email, contact number, and a one-line author note (designation and affiliation) for each author.</li></ul></div>
+   <div class="step"><h3>2. Full paper submission</h3><ul><li>Invited only after the abstract is accepted.</li><li>Original and unpublished, maximum 7,000 words.</li><li>Plagiarism under 10%, with a plagiarism report.</li><li>Save the file under your Presenter ID, assigned after acceptance.</li><li>Follow APA 7th Edition. All communication goes to the corresponding author.</li></ul></div>
+   <div class="step"><h3>3. Registration &amp; presentation</h3><ul><li>Confirm participation by submitting the registration form and paying the fee.</li><li>Presentations are in hybrid mode; in-absentia presentations are accepted for registered authors.</li></ul></div>
+   <div class="step"><h3>4. Publication</h3><ul><li>Selected papers are considered for Scopus-indexed journals, subject to each journal's policies and charges.</li><li>Other accepted papers appear in ISBN conference proceedings.</li><li>Publication fees are communicated later and are not part of the registration fee.</li></ul></div>
+  </div>
+  <div class="format"><h3>Abstract format</h3>Single column, A4 size, 1.5-line spacing, Times New Roman, font size 12, not exceeding 200 words.</div>
+ </div>
+</section>
+
+<section id="dates" class="alt">
+ <div class="wrap award">
+  <div>
+   <h2>Important dates</h2>
+   <ul class="timeline" style="margin-top:22px">
+    <li><b>Registration starts</b> 17 September 2025</li>
+    <li><b>Abstract submission</b> 10 October 2025</li>
+    <li><b>Abstract acceptance notice</b> Within 3 days</li>
+    <li><b>Registration ends</b> 10 October 2025</li>
+    <li><b>Full paper submission</b> 20 October 2025</li>
+    <li class="big"><b>Date of conference</b> 14 November 2025</li>
+   </ul>
+   <p class="note">Spot registration is available.</p>
+  </div>
+  <div>
+   <h2>Best paper award</h2>
+   <p class="lead" style="margin-bottom:18px">Winners receive a cash prize and a memento.</p>
+   <div class="prizes"><div class="prize">1st prize<strong>₹3,000</strong></div><div class="prize">2nd prize<strong>₹1,500</strong></div></div>
+   <p>A best paper is also chosen in each track and receives a Certificate of Merit.</p>
+  </div>
+ </div>
+</section>
+
+<section id="register">
+ <div class="wrap">
+  <h2>Registration and fees</h2>
+  <p class="lead">Every author and co-author presenting a paper must register. Certificates go only to registered authors and participants. The fee includes a conference kit, lunch and refreshments.</p>
+  <div class="tablewrap"><table>
+   <thead><tr><th scope="col">Category</th><th scope="col">Paper presentation (per author)</th><th scope="col">Participation only</th></tr></thead>
+   <tbody>
+    <tr><td>Corporate executives</td><td>₹1,000</td><td>₹700</td></tr>
+    <tr><td>Academicians</td><td>₹750</td><td>₹500</td></tr>
+    <tr><td>Research scholars</td><td>₹500</td><td>₹300</td></tr>
+    <tr><td>Students</td><td>₹300</td><td>₹150</td></tr>
+   </tbody></table></div>
+  <p class="note">TA &amp; DA are not provided.</p>
+  <p style="margin-top:22px"><a class="btn primary" id="regform" href="REPLACE_WITH_REGISTRATION_FORM_LINK">Open registration form</a></p>
+ </div>
+</section>
+
+<section class="alt">
+ <div class="wrap poster">
+  <img src="assets/poster.jpg" alt="Synergy 2K25 conference poster" loading="lazy">
+  <div>
+   <h2>Venue</h2>
+   <p>Christ College of Science &amp; Management<br>Hosur-Malur Main Road, Alambady, Malur, Karnataka – 563160</p>
+   <p style="margin-top:12px">The conference runs in hybrid mode, so you can attend on campus or present online.</p>
+   <p style="margin-top:18px"><a class="btn ghost" href="assets/Synergy_2K25_Brochure.pdf" download>Download the brochure (PDF)</a></p>
+  </div>
+ </div>
+</section>
+
+<section id="committee">
+ <div class="wrap">
+  <h2>Conference committee</h2>
+  <p class="lead" style="margin-bottom:28px">Department of Commerce, Christ College of Science &amp; Management, Malur.</p>
+  <div class="rank"><h3>Chief patron and patron</h3><div class="people">
+   <div class="person"><b>Rev. Fr. Jince George CMI</b><small>Principal, Chief Patron</small></div>
+   <div class="person"><b>Rev. Fr. Ebin V Francis CMI</b><small>Vice-Principal, Patron</small></div></div></div>
+  <div class="rank"><h3>Convenors</h3><div class="people">
+   <div class="person"><b>Mr. Robin Shaji</b><small>HoD, Commerce, Chief Convenor</small></div>
+   <div class="person"><b>Mrs. Shashikala</b><small>Asst. Professor, Convenor</small><a href="tel:+919788411223">9788411223</a></div>
+   <div class="person"><b>Mr. Manjunatha S. V</b><small>Asst. Professor, Convenor</small><a href="tel:+919986658577">9986658577</a></div>
+   <div class="person"><b>Mrs. Anjali Ajay</b><small>Asst. Professor, Co-Convenor</small><a href="tel:+919916956104">9916956104</a></div></div></div>
+  <div class="rank"><h3>Organising members</h3><div class="people">
+   <div class="person"><b>Dr. J Shanthi</b><small>Assoc. Professor</small><a href="tel:+918248754010">8248754010</a></div>
+   <div class="person"><b>Dr. S Aruna</b><small>Asst. Professor</small><a href="tel:+919843387181">9843387181</a></div>
+   <div class="person"><b>Dr. Romeo M</b><small>Asst. Professor</small><a href="tel:+919597925082">9597925082</a></div>
+   <div class="person"><b>Mr. Pavankumar D N</b><small>Asst. Professor</small><a href="tel:+917026427396">7026427396</a></div>
+   <div class="person"><b>Ms. Nayana N Nair</b><small>Asst. Professor</small><a href="tel:+917306104980">7306104980</a></div>
+   <div class="person"><b>Ms. Amalupriya</b><small>Asst. Professor</small><a href="tel:+918592093312">8592093312</a></div>
+   <div class="person"><b>Ms. Sithara Vijayan</b><small>Asst. Professor</small><a href="tel:+917902833913">7902833913</a></div>
+   <div class="person"><b>Mrs. Mamatha D</b><small>Asst. Professor</small><a href="tel:+919980353265">9980353265</a></div>
+   <div class="person"><b>Mr. Binu G</b><small>Asst. Professor</small><a href="tel:+918075097602">8075097602</a></div></div></div>
+  <div class="rank"><h3>Student coordinators</h3><div class="people">
+   <div class="person"><b>Mr. Abin Abraham Mathew</b><a href="tel:+917259288437">7259288437</a></div>
+   <div class="person"><b>Ms. Jansi N M</b><a href="tel:+917483891363">7483891363</a></div>
+   <div class="person"><b>Ms. Indhu K</b><a href="tel:+918778344450">8778344450</a></div></div></div>
+ </div>
+</section>
+
+<section id="contact" class="contact">
+ <div class="wrap">
+  <h2>Contact</h2>
+  <p style="margin-bottom:18px">Questions about submissions or registration? Email <a href="mailto:synergy@christcollegemalur.com">synergy@christcollegemalur.com</a>.</p>
+  <a class="btn primary" href="mailto:synergy@christcollegemalur.com?subject=Synergy%202K25%20abstract%20submission">Email your abstract</a>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <img src="assets/doc-logo.png" alt="Department of Commerce"><br>
+  Department of Commerce, in association with IQAC &amp; IIC<br>
+  Christ College of Science &amp; Management, Hosur-Malur Main Road, Alambady, Malur, Karnataka – 563160<br>
+  © 2025 Synergy 2K25
+ </div>
+</footer>
+
+<script>
+(function(){
+ var b=document.querySelector('.menu'),u=document.getElementById('links');
+ b.addEventListener('click',function(){var o=u.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+ u.addEventListener('click',function(e){if(e.target.tagName==='A'){u.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+})();
+</script>
+</body>
+</html>
